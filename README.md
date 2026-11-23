@@ -1,15 +1,21 @@
+
 <!-- Profile README for github.com/AnilKumarDaggu -->
-<!-- Lives in a public repo named exactly: AnilKumarDaggu/AnilKumarDaggu -->
+<!-- Repository: AnilKumarDaggu/AnilKumarDaggu -->
 
 <h1 align="center">Hi, I'm Anil 👋</h1>
+
 <p align="center">
-  <b>Procurement pro · Supply Chain · Vibe coder · Low-code builder · Motorcycle & Travel etc. </b><br/>
+  <b>Procurement · Supply Chain · Sustainability/Scope 3 · Vibe coder · Low-code builder · Motorcycle & Travel etc.</b><br/>
   Chennai, India
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anilkumardaggu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:anilkumardaggu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/anilkumardaggu">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:anilkumardaggu@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 ---
@@ -42,7 +48,8 @@
 <img src="https://skillicons.dev/icons?i=supabase,postgres,deno,python&theme=dark" alt="Backend"/>
 
 **Dev & Deploy**<br/>
-<img src="https://skillicons.dev/icons?i=vscode,github,git,vercel&theme=dark" alt="Dev and Deploy"/> <img src="builder-tools.svg" alt="Replit, Lovable"/>
+<img src="https://skillicons.dev/icons?i=vscode,github,git,vercel&theme=dark" alt="Dev and Deploy"/>
+<img src="builder-tools.svg" alt="Replit, Lovable"/>
 
 **AI & Automation**<br/>
 <img src="ai-tools.svg" alt="Claude, ChatGPT, Gemini, Kimi, Groq, DeepSeek, n8n, Resend"/>
@@ -60,10 +67,15 @@
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img height="160" src="https://streak-stats.demolab.com?user=AnilKumarDaggu&theme=tokyonight&hide_border=true" alt="Streak"/>
+  <img
+    height="160"
+    src="https://streak-stats.demolab.com?user=AnilKumarDaggu&theme=tokyonight&hide_border=true&border_radius=8&date_format=M%20j%2C%20Y"
+    alt="Anil's GitHub Contribution Streak"
+  />
 </p>
-
 
 ---
 
-<p align="center"><i>Happy to talk AI in procurement, digital twins , supply chain and sustainability (scope 3) — or bikes, cars and planes.</i></p>
+<p align="center">
+  <i>Happy to talk AI in procurement, digital twins, supply chain and sustainability (Scope 3) — or bikes, cars and planes.</i>
+</p>
