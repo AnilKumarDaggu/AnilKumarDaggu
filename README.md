@@ -22,7 +22,7 @@
 
 ### 🧭 About
 
-- 🛒 **Procurement & supply chain by day** — 15+ years, now building the tools I wish I'd had as a buyer
+- 🛒 **Procurement & supply chain by day** — 15+ years, now building the tools I wish I'd had as a buyer/planner
 - ⚡ **Vibe coder & low-code builder** — I turn ideas into working apps with AI, fast
 - 🧭 **My goal** — AI tools that are simple, easy to understand and easy to use
 
